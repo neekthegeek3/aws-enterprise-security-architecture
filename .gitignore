@@ -1,0 +1,16 @@
+# Terraform
+*.tfstate
+*.tfstate.*
+.terraform/
+.terraform.lock.hcl
+crash.log
+*.tfvars
+
+# SSH keys
+*.pem
+esa-appliance-key
+esa-appliance-key.pub
+
+# OS noise
+.DS_Store
+Thumbs.db
